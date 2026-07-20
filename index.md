@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+Jeremy Chong - 4422579
 
 Text can be **bold**, _italic_, or ~~strikethrough~~.
 
